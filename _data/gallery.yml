@@ -7,6 +7,12 @@
 #
 # Fields: title (album name), date (shown under the title), photos (file + caption for each).
 
+- title: Farewell for Zhisong
+  date: December 2026
+  photos:
+    - file: 2026-12-zhisong-farewell.jpg
+      caption: The group gathers to say goodbye to Zhisong
+
 - title: Farewell for Adrien
   date: November 2026
   photos:
